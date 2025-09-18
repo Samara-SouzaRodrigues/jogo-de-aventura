@@ -2,8 +2,7 @@
 
 ## Como executar:
  
-1. Abra o terminal e entre na pasta do jogo (`cd jogo`)  
-2. Execute: `node index.js`
+Abra o terminal e Execute: `node index.js`
 
 ## 🏆 Objetivo:
 Explorar um porão misterioso e interagir com itens e ambientes estratégicos para encontrar o tesouro escondido.
@@ -29,4 +28,5 @@ Entrada, Oficina, Biblioteca, Corredor, Laboratório, Cofre.
 Desenvolvido com JavaScript aplicando conceitos de POO.
 
 Licença
+
 Uso acadêmico e portfólio.
